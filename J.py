@@ -1,0 +1,13 @@
+import wrap
+wrap.world.create_world(1200, 700)
+wrap.sprite.add('mario-enemies',600,350,'armadillo_go')
+wrap.sprite.set_reverse_x(0,True)
+wrap.actions.move(0,100,0,1500)
+wrap.actions.set_angle(0,0)
+wrap.actions.move(0,0,50,500)
+wrap.actions.set_angle(0,90)
+wrap.actions.move(0, -100,0,1000)
+wrap.sprite.set_angle(0,90)
+wrap.actions.set_angle(0,180)
+wrap.actions.move(0, 0,-50,1000)
+wrap.sprite.add_text('стоп',600,300,text_color=[200,190,150])

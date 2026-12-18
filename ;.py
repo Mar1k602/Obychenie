@@ -1,0 +1,11 @@
+import random
+a = random.uniform(0, 1)
+b = random.uniform(0, 1)
+c = random.uniform(0, 1)
+f = random.uniform(0, 1)
+r = random.uniform(0, 1)
+print(round(a, 5))
+print(round(b, 5))
+print(round(c, 5))
+print(round(f, 5))
+print(round(r, 5))
